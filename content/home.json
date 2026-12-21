@@ -1,0 +1,35 @@
+{
+  "hero": {
+    "label": "Computer Science student / Developer",
+    "headline": "Hello, I’m [Your Name].",
+    "lede": "I’m a Computer Science student interested in **backend engineering**, **application security** and **AI engineering**. I like building systems that are reliable, understandable and safe to run.",
+    "focusAreas": [
+      { "key": "backend", "value": "APIs, data, services" },
+      { "key": "security", "value": "Threat modelling, secure defaults" },
+      { "key": "ai", "value": "Applied ML systems" }
+    ]
+  },
+  "projectsSection": {
+    "index": "01 / things I’ve built",
+    "heading": "Selected projects",
+    "moreLabel": "All projects"
+  },
+  "writingSection": {
+    "index": "02 / ideas, research and learnings",
+    "heading": "Writing & notes",
+    "moreLabel": "All articles"
+  },
+  "aboutSection": {
+    "index": "03 — a little context",
+    "heading": "About me",
+    "meta": "profile",
+    "lead": "I’m a Computer Science student exploring how to build software that is dependable and secure.",
+    "body": "[Add two or three sentences about your background, what you are currently learning and what you want to work on next.]",
+    "moreLabel": "Read more about me"
+  },
+  "contactSection": {
+    "index": "04 / get in touch",
+    "heading": "Have something in mind?",
+    "body": "I’m open to conversations about internships, collaboration and backend, security or AI projects."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "[Your Name]",
+  "title": "[Your Name] — Computer Science student and developer",
+  "description": "Personal portfolio of a Computer Science student focused on backend engineering, application security and AI engineering.",
+  "email": "you@example.com",
+  "emailPlaceholder": true,
+  "githubUrl": "https://github.com/your-username",
+  "linkedinUrl": "https://linkedin.com/in/your-username",
+  "socialPlaceholder": true,
+  "resume": {
+    "label": "Resume",
+    "href": "/resume.pdf",
+    "soon": true
+  },
+  "nav": [
+    { "label": "Home", "to": "/", "soon": false },
+    { "label": "Projects", "to": "/projects", "soon": false },
+    { "label": "Writing", "to": "/writing", "soon": false },
+    { "label": "About", "to": "/about", "soon": false },
+    { "label": "Resume", "to": "/resume.pdf", "soon": true, "isResume": true }
+  ],
+  "footerLinks": [
+    { "label": "Home", "to": "/" },
+    { "label": "Projects", "to": "/projects" },
+    { "label": "Writing", "to": "/writing" },
+    { "label": "About", "to": "/about" }
+  ],
+  "copyright": "[Your Name]",
+  "year": 2026
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio",
+  "description": "Personal portfolio of a Computer Science student focused on backend engineering, application security, and AI engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
